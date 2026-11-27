@@ -1,6 +1,10 @@
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/smarttochoice/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/smarttochoice/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
 # Turkey Run — The Great Escape
 
-A turkey-run-game-01 entry: a complete, original turkey escape game that
+An entry for the [turkey-run-game-01 bounty on make.fun](https://make.fun/bounty/turkey-run-game-01): a complete, original turkey escape game that
 plays offline in a desktop browser from its own files.
 
 You are a turkey on the morning of Thanksgiving. The farmer is coming for
